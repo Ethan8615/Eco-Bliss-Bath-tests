@@ -1,0 +1,5 @@
+node_modules/
+mysql/
+frontend/rapport/
+frontend/cypress/videos/
+frontend/cypress/screenshots/
